@@ -28,14 +28,14 @@ python meet_convoy_gui.py
 python meet_convoy.py
 ```
 
-## ダウンロード（Windows 実行ファイル）
+## ダウンロード（Windows 版）
 
-Python のインストールは不要です。単一ファイルの exe をダウンロードできます：
+Python のインストールは不要です。圧縮ファイルをダウンロードして解凍し、中の exe を起動してください：
 
-- [ResonanceSolsticeConvoyCalculator.exe（最新版）をダウンロード](https://github.com/Alzero50/resonance-solstice-book-forest-convoy-calculator/releases/latest/download/ResonanceSolsticeConvoyCalculator.exe)
+- [ResonanceSolsticeConvoyCalculator-win64.zip（最新版）をダウンロード](https://github.com/Alzero50/resonance-solstice-book-forest-convoy-calculator/releases/latest/download/ResonanceSolsticeConvoyCalculator-win64.zip)
 - [すべてのリリースとリリースノートを見る](https://github.com/Alzero50/resonance-solstice-book-forest-convoy-calculator/releases)
 
-ダウンロード後はダブルクリックで起動します。単一ファイル版は初回起動時に一時ディレクトリへランタイムを展開します。Windows で発行元不明の警告が表示された場合は「詳細情報」→「実行」を選択してください。コマンドライン版は Python が必要です。
+解凍後、`ResonanceSolsticeConvoyCalculator.exe` をダブルクリックすると起動します。起動時に一時ディレクトリへ展開する必要はありません。Windows で発行元不明の警告が表示された場合は「詳細情報」→「実行」を選択してください。コマンドライン版は Python が必要です。
 
 ## GUI の操作
 

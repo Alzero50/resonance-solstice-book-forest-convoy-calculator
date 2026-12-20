@@ -28,14 +28,14 @@ python meet_convoy_gui.py
 python meet_convoy.py
 ```
 
-## Download (Windows Executable)
+## Download (Windows)
 
-No Python installation is required. Download the single-file executable:
+No Python installation is required. Download the archive, extract it, and run the exe inside:
 
-- [Download ResonanceSolsticeConvoyCalculator.exe (latest)](https://github.com/Alzero50/resonance-solstice-book-forest-convoy-calculator/releases/latest/download/ResonanceSolsticeConvoyCalculator.exe)
+- [Download ResonanceSolsticeConvoyCalculator-win64.zip (latest)](https://github.com/Alzero50/resonance-solstice-book-forest-convoy-calculator/releases/latest/download/ResonanceSolsticeConvoyCalculator-win64.zip)
 - [View all releases and release notes](https://github.com/Alzero50/resonance-solstice-book-forest-convoy-calculator/releases)
 
-Double-click the downloaded file to run. The single-file build extracts runtime libraries to a temporary directory on first launch. If Windows shows an unknown publisher warning, choose "More info" → "Run anyway". The command-line version still requires Python.
+After extracting, double-click `ResonanceSolsticeConvoyCalculator.exe` to run; no extraction to a temporary directory is needed at startup. If Windows shows an unknown publisher warning, choose "More info" → "Run anyway". The command-line version still requires Python.
 
 ## GUI Controls
 
