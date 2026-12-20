@@ -28,6 +28,15 @@ python meet_convoy_gui.py
 python meet_convoy.py
 ```
 
+## 下载（Windows 可执行文件）
+
+无需安装 Python，可直接下载单文件 exe：
+
+- [下载 ResonanceSolsticeConvoyCalculator.exe（最新版）](https://github.com/Alzero50/resonance-solstice-book-forest-convoy-calculator/releases/latest/download/ResonanceSolsticeConvoyCalculator.exe)
+- [查看所有版本与 Release 说明](https://github.com/Alzero50/resonance-solstice-book-forest-convoy-calculator/releases)
+
+下载后双击即可运行。单文件版首次启动时会把运行库解压到临时目录；如果 Windows 提示未知发布者，可选择“更多信息”→“仍要运行”。命令行版本仍需要 Python 环境。
+
 ## 图形界面操作
 
 | 操作 | 说明 |
